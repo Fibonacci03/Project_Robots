@@ -2,7 +2,7 @@
 
 This repository contains the numerical simulation and technical audit for the singularity handling methodology proposed by W. Chong, M. Jorda, and O. Khatib. The framework is validated using a 6-DOF Unimation PUMA 560 serial manipulator.
 
-**Authors:** Ricardo Muñoz & Allan Corozo  
+**Authors:** Ricardo Muñoz & Allan Rodríguez  
 **Course:** MCTG1021 - Mobile and Articulated Robots  
 **Institution:** Escuela Superior Politécnica del Litoral (ESPOL)
 
