@@ -13,18 +13,24 @@ When a robotic manipulator approaches a kinematic singularity, traditional Moore
 To run these simulations, you need Python 3.8+ and the following libraries:
 ```bash
 pip install numpy matplotlib roboticstoolbox-python spatialmath-python
+```
 
 ## 🚀 How to Run the Simulations
 
 **1. To observe the failure of classical kinematics:**
 ```bash
 python escenario_A_fallo.py
+```
 This will open a 3D plot and generate a dashboard showing the velocity explosion.
 
-**2. To observe the robust singularity handling:
+**2. To observe the robust singularity handling:**
+```bash
 python escenario_B_chong.py
+```
 This will execute the same trajectory, but the joint velocities will remain safely bounded within physical limits.
 
-**3. To generate the final comparative analysis:
+**3. To generate the final comparative analysis:**
+```bash
 python generate_comparative_plot.py
+```
 This generates the benchmark plots comparing both control schemes.
