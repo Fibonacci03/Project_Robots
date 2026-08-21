@@ -17,14 +17,6 @@ pip install numpy matplotlib roboticstoolbox-python spatialmath-python
 
 ## 🚀 How to Run the Simulations
 
-## 🧠 Core Engine (Not Executable)
-
-**`singularity_handler.py`**
-This file is the mathematical backbone of the project and is not meant to be executed directly. It is imported by the scenario scripts to:
-* Compute the system Jacobian matrix.
-* Perform real-time Singular Value Decomposition (SVD).
-* Calculate the dynamically damped pseudo-inverse using the cubic Hermite weighting polynomial $\eta$.
-
 **1. To observe the failure of classical kinematics:**
 ```bash
 python escenario_A_fallo.py
@@ -42,3 +34,9 @@ This will execute the same trajectory, but the joint velocities will remain safe
 python generate_comparative_plot.py
 ```
 This generates the benchmark plots comparing both control schemes.
+
+**`singularity_handler.py`**
+This file is the mathematical backbone of the project and is not meant to be executed directly. It is imported by the scenario scripts to:
+* Compute the system Jacobian matrix.
+* Perform real-time Singular Value Decomposition (SVD).
+* Calculate the dynamically damped pseudo-inverse using the cubic Hermite weighting polynomial $\eta$.
